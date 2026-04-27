@@ -1,0 +1,172 @@
+{
+  "settings": {
+    "interval": 12000,
+    "theme": "light"
+  },
+  "menus": [
+    {
+      "date": "2026-04-11",
+      "voorgerecht": "Ossenstaartsoep met bosui",
+      "hoofdgerecht": "Gebraden Kipfilet met dragonsaus, seizoensgroenten en aardappelpuree",
+      "nagerecht": "Huisgemaakte Appeltaart met slagroom"
+    },
+    {
+      "date": "2026-04-12",
+      "voorgerecht": "Franse Uiensoep",
+      "hoofdgerecht": "Zalmfilet uit de oven met dille, krieltjes en peultjes",
+      "nagerecht": "Chocolademousse met rood fruit"
+    }
+  ],
+  "programs": [
+    {
+      "date": "2026-04-15",
+      "activities": [
+        { "time": "09:30", "name": "Handwerken | Naai- en verstelwerk door Rikie en Ina" },
+        { "time": "10:45", "name": "Gymnastiek" },
+        { "time": "15:00", "name": "Héél Stegemanhof bakt (GrandCafé)" },
+        { "time": "17:15", "name": "Broodmaaltijd in het GrandCafé" },
+        { "time": "18:30", "name": "Ouderenkoor Aalten" }
+      ]
+    },
+    {
+      "date": "2026-04-16",
+      "activities": [
+        { "time": "14:30", "name": "Beweeggroep met muziek" },
+        { "time": "15:00", "name": "Handwerken" },
+        { "time": "17:15", "name": "Broodmaaltijd in het GrandCafé" }
+      ]
+    },
+    {
+      "date": "2026-04-17",
+      "activities": [
+        { "time": "10:00", "name": "Fysio training op maat" },
+        { "time": "14:30", "name": "Sjoelen" }
+      ]
+    },
+    {
+      "date": "2026-04-18",
+      "activities": [
+        { "time": "19:00", "name": "Weeksluiting" }
+      ]
+    },
+    {
+      "date": "2026-04-20",
+      "activities": [
+        { "time": "10:45", "name": "Geheugenactivering" },
+        { "time": "15:00", "name": "Spelmiddag" }
+      ]
+    },
+    {
+      "date": "2026-04-21",
+      "activities": [
+        { "time": "10:00", "name": "Schilderclub" },
+        { "time": "17:15", "name": "Broodmaaltijd in het GrandCafé" }
+      ]
+    },
+    {
+      "date": "2026-04-22",
+      "activities": [
+        { "time": "15:00", "name": "Kroamschudden bij de kinderboerderij" },
+        { "time": "17:15", "name": "Broodmaaltijd in het GrandCafé" }
+      ]
+    },
+    {
+      "date": "2026-04-23",
+      "activities": [
+        { "time": "10:30", "name": "Een goed gesprek o.l.v. Petra Speelman" },
+        { "time": "14:30", "name": "Beweeggroep met muziek" },
+        { "time": "15:00", "name": "Handwerken" },
+        { "time": "17:15", "name": "Broodmaaltijd in het GrandCafé" }
+      ]
+    },
+    {
+      "date": "2026-04-24",
+      "activities": [
+        { "time": "10:00", "name": "Fysio training op maat" },
+        { "time": "14:30", "name": "Sjoelen" }
+      ]
+    },
+    {
+      "date": "2026-04-25",
+      "activities": [
+        { "time": "15:00", "name": "'Samen is gezelliger' - Bingo" },
+        { "time": "19:00", "name": "Weeksluiting met het Evangelisatiekoor" }
+      ]
+    },
+    {
+      "date": "2026-04-27",
+      "activities": [
+        { "time": "09:30", "name": "Koningsdag | Koffie & thee" },
+        { "time": "10:00", "name": "Muziekvereniging Excelsior" }
+      ]
+    },
+    {
+      "date": "2026-04-28",
+      "activities": [
+        { "time": "10:00", "name": "Schilderclub" },
+        { "time": "17:15", "name": "Broodmaaltijd in het GrandCafé" }
+      ]
+    },
+    {
+      "date": "2026-04-29",
+      "activities": [
+        { "time": "10:45", "name": "Gymnastiek" },
+        { "time": "17:15", "name": "Broodmaaltijd in het GrandCafé" },
+        { "time": "18:30", "name": "Ouderenkoor Aalten" }
+      ]
+    },
+    {
+      "date": "2026-04-30",
+      "activities": [
+        { "time": "14:30", "name": "Beweeggroep met muziek" },
+        { "time": "15:00", "name": "Handwerken" },
+        { "time": "17:15", "name": "Broodmaaltijd in het GrandCafé" }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "id": "welkom",
+      "type": "text",
+      "title": "Welkom bij Stegemanhof",
+      "content": "Wij hopen dat u een prettig verblijf heeft. Heeft u vragen? Onze medewerkers staan voor u klaar.",
+      "image": "/images/logo_marge_klompe.webp"
+    },
+    {
+      "id": "baking-event",
+      "type": "image",
+      "title": "Héél Stegemanhof bakt",
+      "subtitle": "Woensdag 15 april om 15:00 uur in het GrandCafé",
+      "image": "/images/bak_festijn.jpg",
+      "startDate": "2026-04-11",
+      "endDate": "2026-04-15"
+    },
+    {
+      "id": "kids-farm",
+      "type": "image",
+      "title": "Kroamschudden bij de kinderboerderij",
+      "subtitle": "Woensdag 22 april om 15:00 uur (Alleen voor bewoners)",
+      "image": "/images/kinderboerderij.jpg",
+      "startDate": "2026-04-15",
+      "endDate": "2026-04-22"
+    },
+    {
+      "id": "bingo-night",
+      "type": "image",
+      "title": "Bingo Middag",
+      "subtitle": "Zaterdag 25 april om 15:00 uur. Iedereen is welkom!",
+      "image": "/images/bingo.jpg",
+      "startDate": "2026-04-18",
+      "endDate": "2026-04-25"
+    },
+    {
+      "id": "kings-day",
+      "type": "image",
+      "title": "Koningsdag 2026",
+      "subtitle": "Maandag 27 april vanaf 9:30 uur met Muziekvereniging Excelsior",
+      "image": "/images/koningsdag.jpg",
+      "startDate": "2026-04-20",
+      "endDate": "2026-04-27"
+    }
+  ]
+}

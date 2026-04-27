@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berichtenbord - Beheer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/css/style.css">
+    <link rel="stylesheet" href="/src/css/admin.css">
+</head>
+<body class="admin-page">
+    <div id="admin-app">
+        <header class="admin-header">
+            <h1>Berichtenbord Beheer</h1>
+            <button id="save-btn" class="btn-primary">Wijzigingen Opslaan</button>
+        </header>
+
+        <main class="admin-main">
+            <section class="admin-section" id="menu-editor">
+                <div class="section-header">
+                    <h2><span class="icon">🍴</span> Menu Planner</h2>
+                    <button id="add-menu-btn" class="btn-small">+ Nieuw Menu Toevoegen</button>
+                </div>
+                <div id="menus-list">
+                    <!-- Menu items will be listed here -->
+                </div>
+            </section>
+
+            <section class="admin-section" id="program-editor">
+                <div class="section-header">
+                    <h2><span class="icon">📅</span> Dagprogramma Planner</h2>
+                    <button id="add-program-btn" class="btn-small">+ Nieuwe Dag Toevoegen</button>
+                </div>
+                <div id="programs-list">
+                    <!-- Program items will be listed here -->
+                </div>
+            </section>
+
+            <section class="admin-section" id="slides-editor">
+                <h2><span class="icon">🖼️</span> Overige Slides</h2>
+                <div id="slides-list">
+                    <!-- Slides will be listed here -->
+                </div>
+                <button id="add-slide-btn" class="btn-secondary">+ Nieuwe Slide Toevoegen</button>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="/src/js/admin.js"></script>
+</body>
+</html>

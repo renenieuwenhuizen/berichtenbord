@@ -1,0 +1,30 @@
+[Unit]
+Description=Berichtenbord Narrowcasting Server
+After=network.target
+
+[Service]
+# User and Group to run the service
+# Note: Ensure this user exists (e.g., 'berichtenbord' as suggested in INSTALLATIEHANDLEIDING.md)
+User=berichtenbord
+Group=berichtenbord
+
+# Directory where the project is installed
+WorkingDirectory=/home/berichtenbord/berichtenbord
+
+# Path to the node binary. 
+# If using NVM, find it with: which node
+# Example: /home/berichtenbord/.nvm/versions/node/v24.0.0/bin/node
+ExecStart=/usr/bin/node src/server.js
+
+# Environment variables are loaded by the app via dotenv from the WorkingDirectory
+# You can also specify an EnvironmentFile here if preferred:
+# EnvironmentFile=/home/berichtenbord/berichtenbord/.env
+
+Restart=always
+RestartSec=10
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=berichtenbord
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berichtenbord - Informatie Scherm</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/css/style.css">
+</head>
+<body>
+    <div id="app">
+        <header id="main-header">
+            <div class="logo-container">
+                <img src="/images/logo_marge_klompe.webp" alt="Marge Klompe Logo" id="logo">
+            </div>
+            <div class="info-container">
+                <div id="clock">00:00:00</div>
+                <div id="date">Zaterdag 11 April</div>
+            </div>
+        </header>
+
+        <main id="carousel-container">
+            <div id="slides-wrapper">
+                <!-- Slides will be injected here -->
+            </div>
+        </main>
+
+        <footer id="main-footer">
+            <div class="ticker-wrap">
+                <div class="ticker">
+                    <span>Welkom bij Berichtenbord</span>
+                    <span>•</span>
+                    <span>Eet smakelijk!</span>
+                    <span>•</span>
+                    <span>Dinsdag: Koffiemorgen in de lounge</span>
+                    <span>•</span>
+                    <span>Vrijdag: Muziekavond</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script type="module" src="/src/js/main.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(reg => console.log('SW Registered!', reg))
+                    .catch(err => console.log('SW Registration failed:', err));
+            });
+        }
+    </script>
+</body>
+</html>
