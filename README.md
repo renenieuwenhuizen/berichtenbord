@@ -11,9 +11,6 @@ Dit project is een modern informatiesysteem (narrowcasting) voor **Berichtenbord
 - **Weersinformatie**: Actuele weersverwachting voor de regio.
 - **Beheerpaneel**: Een intuïtieve `/admin.html` pagina om content aan te passen zonder technische kennis.
 - **Multi-Location Support**: Ondersteuning voor meerdere locaties op één server via een URL parameter (bijv. `?location=stegemanhof`). Elk heeft zijn eigen data en wachtwoorden.
-
-> [!NOTE]
-> In deze documentatie wordt `berichtenbord.nl` gebruikt als placeholder. Vervang dit door de daadwerkelijke URL of het IP-adres waarop jouw Berichtenbord server draait (bijv. `berichtenbord.nl` of `192.168.1.100`).
 - **Offline Ondersteuning**: Het scherm blijft functioneren bij tijdelijk internetverlies dankzij lokale caching en Service Workers.
 - **Kiosk Modus**: Geoptimaliseerd voor een Raspberry Pi Zero die automatisch opstart in een fullscreen browser.
 
